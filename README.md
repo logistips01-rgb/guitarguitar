@@ -10,5 +10,6 @@ guitle.com compara precios de guitarras. Este repo lee los productos de guitargu
   precio, stock y su ruta de categorías. Cada lectura sigue por donde lo dejó la anterior.
 - Fichas, solo las que hacen falta: productos que no salen en ninguna categoría (o dejan de salir 48 h) y, con el
   tiempo que sobre, una ficha propia por producto como mucho una vez al mes. De cada ficha guarda solo su JSON-LD.
+- Con el catálogo ya leído, una vuelta cada 3 días: entre vuelta y vuelta, las lecturas no hacen ninguna petición.
 - Una frase de stock que no conoce no se interpreta: sale en `informe.txt` para mirarla.
 - Lo leído queda en la rama `resultados`.

@@ -54,6 +54,9 @@ STOCK = {"in stock": "http://schema.org/InStock",
          "out of stock": "http://schema.org/OutOfStock"}         # agotado (la ficha dice OutOfStock)
 VISTO_HORAS = 48   # un producto que no sale en las páginas de categoría en 48 h pasa delante en las fichas
 FICHA_DIAS = 30    # y cada ficha se vuelve a abrir como mucho al mes (fotos, nombre, categorías)
+# Manuel, 19/12: con el catálogo ya leído, una vuelta cada 3 días. Tras una vuelta completa de las páginas de
+# categoría, las lecturas no hacen ninguna petición hasta que pasen (6 h de margen por la hora fija de las lecturas).
+DIAS_ENTRE_VUELTAS = 3
 
 
 def ahora():
@@ -195,6 +198,15 @@ def main():
         log("PARADA: tres lecturas seguidas con 403/429. Se reanuda a mano (input «reanudar»).")
         guardar("parada")
         return 2
+    vuelta = estado.get("listados_vuelta")
+    if vuelta and "--ya" not in sys.argv:
+        hecha = datetime.fromisoformat(vuelta.replace("Z", "+00:00"))
+        toca = hecha + timedelta(days=DIAS_ENTRE_VUELTAS, hours=-6)
+        if datetime.now(timezone.utc) < toca:
+            log(f"descanso: última vuelta completa {vuelta}; la siguiente desde {toca.strftime('%Y-%m-%dT%H:%MZ')} "
+                f"(una cada {DIAS_ENTRE_VUELTAS} días). Sin peticiones.")
+            guardar("descanso")
+            return 0
     espera_min = max(ESPERA[0], float(estado.get("espera", ESPERA[0])))
 
     # robots.txt
