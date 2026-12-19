@@ -5,10 +5,10 @@ guitle.com compara precios de guitarras. Este repo lee los productos de guitargu
 
 - Respeta su robots.txt y su Crawl-delay; de 3 a 6 s entre petición y petición.
 - Un 403 o 429 para la lectura y la siguiente va al doble de espera; tres seguidas, se para hasta revisarlo a mano.
-- Precio y stock, por las páginas de categoría (/guitars/, /amps/, /pedals/...; 40 productos por página): cada
-  lectura sigue por donde lo dejó la anterior.
-- Fichas, solo las que hacen falta: una vez por producto nuevo de `urls.txt` (guitarras y equipo de las marcas que
-  compara guitle) para su categoría, marca y foto; las de productos que no salen en las categorías, cada 48 h; y
-  cada ficha, como mucho una vez al mes. De cada ficha guarda solo su JSON-LD, sin descripciones.
+- Lee por páginas de categoría (las subcategorías de /guitars/, /amps/, /pedals/...; 40 productos por página): de
+  cada producto de `urls.txt` (guitarras y equipo de las marcas que compara guitle) saca nombre, marca, foto,
+  precio, stock y su ruta de categorías. Cada lectura sigue por donde lo dejó la anterior.
+- Fichas, solo las que hacen falta: productos que no salen en ninguna categoría (o dejan de salir 48 h) y, con el
+  tiempo que sobre, una ficha propia por producto como mucho una vez al mes. De cada ficha guarda solo su JSON-LD.
 - Una frase de stock que no conoce no se interpreta: sale en `informe.txt` para mirarla.
 - Lo leído queda en la rama `resultados`.
