@@ -1,0 +1,75 @@
+name: leer
+
+# Lector de Guitarguitar para guitle.com (leer.py): dos veces al día, ~45 min cada vez, a su ritmo y con su robots.txt.
+# Lo leído y el estado van a la rama «resultados» (un commit sin historia: el repo no crece). guitle lo recoge de ahí.
+on:
+  schedule:
+    - cron: "41 6 * * *"
+    - cron: "11 18 * * *"
+  workflow_dispatch:
+    inputs:
+      minutos:
+        description: "Minutos de lectura (como mucho 50)"
+        required: false
+        default: "45"
+      reanudar:
+        description: "«si» quita la PARADA tras 3 lecturas seguidas con 403/429"
+        required: false
+        default: "no"
+
+concurrency:
+  group: leer
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  leer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Estado de la lectura anterior (rama resultados)
+        run: |
+          mkdir -p "$RUNNER_TEMP/resultados"
+          if git fetch -q --depth 1 origin resultados; then
+            git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/resultados"
+            echo "anterior: $(git log -1 --format='%h %cI' FETCH_HEAD)"
+          else
+            echo "primera lectura"
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Leer
+        env:
+          MINUTOS: ${{ inputs.minutos || '45' }}
+          REANUDAR: ${{ inputs.reanudar || 'no' }}
+        run: |
+          case "$MINUTOS" in ''|*[!0-9]*) MINUTOS=45 ;; esac
+          [ "$MINUTOS" -gt 50 ] && MINUTOS=50
+          extra=""; [ "$REANUDAR" = si ] && extra="--reanudar"
+          python -u leer.py "$MINUTOS" "$RUNNER_TEMP/resultados" $extra
+
+      - name: Subir resultados (rama resultados)
+        if: ${{ !cancelled() }}
+        run: |
+          cd "$RUNNER_TEMP/resultados"
+          [ -f estado.json ] || { echo "nada que subir"; exit 0; }
+          export GIT_DIR="$GITHUB_WORKSPACE/.git" GIT_WORK_TREE="$PWD" GIT_INDEX_FILE="$RUNNER_TEMP/resultados.index"
+          export GIT_AUTHOR_NAME="guitle (GitHub Actions)" GIT_AUTHOR_EMAIL="noreply@guitle.com"
+          export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME" GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
+          rm -f "$GIT_INDEX_FILE"
+          git add -A .
+          commit=$(git commit-tree "$(git write-tree)" -m "resultados: lectura del run $GITHUB_RUN_ID")
+          for vez in 1 2 3; do
+            git push -q --force origin "$commit:refs/heads/resultados" && { echo "subido: $commit"; exit 0; }
+            sleep $((vez * 10))
+          done
+          echo "::error::no se pudo subir la rama resultados"; exit 1
