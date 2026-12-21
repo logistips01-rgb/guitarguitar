@@ -13,3 +13,10 @@ guitle.com compara precios de guitarras. Este repo lee los productos de guitargu
 - Con el catálogo ya leído, una vuelta cada 3 días: entre vuelta y vuelta, las lecturas no hacen ninguna petición.
 - Una frase de stock que no conoce no se interpreta: sale en `informe.txt` para mirarla.
 - Lo leído queda en la rama `resultados`.
+
+## Fotos de Donner (`fotos.py`, `.github/workflows/fotos.yml`)
+
+Miniaturas de las fotos de Donner que faltan en guitle (lista en `fotos.json`, la pone guitle), 10 min al día dentro
+de los 100. Se reparten con el ordenador de Manuel por el nombre de la miniatura (aquí las pares, allí las impares):
+nunca se hace la misma dos veces. Mismo recorte que guitle, su robots.txt, de 1 a 2 s entre foto y foto, y un 403 o
+429 para con esa web y la siguiente vez va al doble de espera. Lo hecho queda en la rama `fotos`.
