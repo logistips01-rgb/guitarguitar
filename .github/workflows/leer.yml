@@ -3,10 +3,9 @@ name: leer
 # Lector de Guitarguitar para guitle.com (leer.py): dos veces al día, ~45 min cada vez, a su ritmo y con su robots.txt.
 # Manuel, 19/12: como mucho 100 minutos de lectura al día en este repo (contando todo lo que lea).
 # Lo leído y el estado van a la rama «resultados» (un commit sin historia: el repo no crece). guitle lo recoge de ahí.
+# 21/12/2026: sin hora fija. Desde GitHub su robots.txt da 403 (tres seguidas); se lee desde la sesión de Claude con
+# este mismo leer.py (guitle: servidor/leer-guitarguitar-sesion.sh). Aquí queda el botón, para probar a mano.
 on:
-  schedule:
-    - cron: "41 6 * * *"
-    - cron: "11 18 * * *"
   workflow_dispatch:
     inputs:
       minutos:
