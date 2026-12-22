@@ -34,8 +34,9 @@ from pathlib import Path
 BASE = "https://www.guitarguitar.co.uk"
 SITEMAP = BASE + "/sitemap-products.xml"
 # El mismo nombre de lector que usa guitle en todas sus lecturas
-USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-              "(KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36")
+# Manuel, 22/12/2026: el lector se presenta como guitle (antes, como Chrome); robots.txt leído como guitle.bot.
+USER_AGENT = "Mozilla/5.0 (compatible; guitle.bot/1.0; +https://guitle.com)"
+ROBOTS_AGENT = "guitle.bot"
 HEADERS = {"User-Agent": USER_AGENT, "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
            "Accept-Language": "en-GB,en;q=0.9", "Accept-Encoding": "gzip"}
 ESPERA = (3.0, 6.0)
@@ -223,7 +224,7 @@ def main():
             estado["espera"] = espera_min * 2
         guardar(f"robots {cod}")
         return 1
-    crawl = float(rp.crawl_delay(USER_AGENT) or 0)
+    crawl = float(rp.crawl_delay(ROBOTS_AGENT) or 0)
     espera = (max(espera_min, crawl), max(ESPERA[1], espera_min * 2, crawl))
     log(f"robots.txt: HTTP {cod} · espera {espera[0]:g}-{espera[1]:g} s")
 
@@ -232,7 +233,7 @@ def main():
 
     # sitemap (una vez por lectura)
     pausa()
-    if not rp.can_fetch(USER_AGENT, SITEMAP):
+    if not rp.can_fetch(ROBOTS_AGENT, SITEMAP):
         log("sitemap prohibido por robots.txt: no se lee")
         guardar("sitemap prohibido")
         return 1
@@ -280,7 +281,7 @@ def main():
     pendientes = sum(1 for u in urls if prioridad(u)[0] < 3)
     limite = time.time() + minutos * 60 * (PARTE_LISTADOS if pendientes else 1)
     pausa()
-    cod, xml = pedir(GENERAL) if rp.can_fetch(USER_AGENT, GENERAL) else (0, "")
+    cod, xml = pedir(GENERAL) if rp.can_fetch(ROBOTS_AGENT, GENERAL) else (0, "")
     if cod in (403, 429):
         estado["espera"], estado["parada"] = espera_min * 2, estado.get("parada", 0) + 1
         log(f"sitemap general: HTTP {cod}: se para (norma 5); la próxima a {estado['espera']:g} s")
@@ -303,7 +304,7 @@ def main():
             i_cat, pag_n = 0, 1
             break
         url = cats[i_cat] + (f"page-{pag_n}/" if pag_n > 1 else "")
-        if not rp.can_fetch(USER_AGENT, url):
+        if not rp.can_fetch(ROBOTS_AGENT, url):
             log(f"{url}: prohibida por robots.txt, se salta")
             i_cat, pag_n = i_cat + 1, 1
             continue
@@ -367,7 +368,7 @@ def main():
     # 2. Fichas
     # Solo las fichas que hacen falta (nuevas, no vistas en las páginas de categoría, o de hace más de un mes);
     # las demás no se abren: si no queda ninguna, la lectura acaba antes.
-    cola = sorted((u for u in urls if rp.can_fetch(USER_AGENT, u) and prioridad(u)[0] < 3), key=prioridad) \
+    cola = sorted((u for u in urls if rp.can_fetch(ROBOTS_AGENT, u) and prioridad(u)[0] < 3), key=prioridad) \
         if not motivo.startswith("norma") else []
     log(f"fichas: {len(urls)} en la lista · {sum(1 for u in urls if prioridad(u)[0] == 0)} sin datos · "
         f"{sum(1 for u in urls if (prods.get(u) or {}).get('ld') and not prods[u].get('ficha'))} solo con la página "
