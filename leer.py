@@ -35,8 +35,9 @@ BASE = "https://www.guitarguitar.co.uk"
 SITEMAP = BASE + "/sitemap-products.xml"
 # El mismo nombre de lector que usa guitle en todas sus lecturas
 # Manuel, 22/12/2026: el lector se presenta como guitle (antes, como Chrome); robots.txt leído como guitle.bot.
-USER_AGENT = "Mozilla/5.0 (compatible; guitle.bot/1.0; +https://guitle.com)"
-ROBOTS_AGENT = "guitle.bot"
+# 24/12/2026 (Manuel): guitle-lectura, sistema de lectura de precios, en vez de guitle.bot.
+USER_AGENT = "Mozilla/5.0 (compatible; guitle-lectura/1.0; sistema de lectura de precios; +https://guitle.com)"
+ROBOTS_AGENT = "guitle-lectura"
 HEADERS = {"User-Agent": USER_AGENT, "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
            "Accept-Language": "en-GB,en;q=0.9", "Accept-Encoding": "gzip"}
 ESPERA = (3.0, 6.0)

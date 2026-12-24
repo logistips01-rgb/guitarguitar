@@ -29,8 +29,9 @@ from urllib.parse import urlsplit, urlunsplit
 from PIL import Image, ImageChops, ImageOps
 
 # Manuel, 22/12/2026: el lector se presenta como guitle (antes, como Chrome); robots.txt leído como guitle.bot.
-USER_AGENT = "Mozilla/5.0 (compatible; guitle.bot/1.0; +https://guitle.com)"
-ROBOTS_AGENT = "guitle.bot"
+# 24/12/2026 (Manuel): guitle-lectura, sistema de lectura de precios, en vez de guitle.bot.
+USER_AGENT = "Mozilla/5.0 (compatible; guitle-lectura/1.0; sistema de lectura de precios; +https://guitle.com)"
+ROBOTS_AGENT = "guitle-lectura"
 # Las mismas cabeceras que guitle (scraper/fetch.py): con otras, Shopify sirve la foto en otro formato
 HEADERS = {"User-Agent": USER_AGENT, "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
            "Accept-Language": "es-ES,es;q=0.9,en;q=0.8"}
