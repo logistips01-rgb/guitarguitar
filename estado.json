@@ -1,0 +1,21 @@
+{
+ "github": {
+  "espera": 24.0,
+  "parada": 3,
+  "ultima": {
+   "fin": "2026-12-21T19:55:20Z",
+   "motivo": "robots 403"
+  }
+ },
+ "listados": {
+  "pag": 1,
+  "url": "https://www.guitarguitar.co.uk/guitars/acoustic/12-string/"
+ },
+ "listados_vuelta": "2026-12-26T05:40:19Z",
+ "parada": 0,
+ "ultima": {
+  "fin": "2026-12-26T06:08:08Z",
+  "motivo": "tiempo"
+ },
+ "via": "sesion"
+}

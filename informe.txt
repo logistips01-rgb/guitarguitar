@@ -1,0 +1,10 @@
+== Guitarguitar · 2026-12-26T05:23:48Z · 45 min
+robots.txt: HTTP 200 · espera 3-6 s
+sitemap: HTTP 200 · 15641 productos
+categorías: 176 (sitemap general HTTP 200)
+https://www.guitarguitar.co.uk/recording/software/: HTTP 200, 0 productos: se pasa a la siguiente categoría
+páginas de categoría: vuelta completa (2026-12-26T05:40:19Z); la siguiente, en la próxima lectura
+páginas de categoría: 194 leídas · 2617 productos de la lista vistos (7 nuevos, 21 con precio o stock cambiado) · 2552 fuera de la lista · sigue en https://www.guitarguitar.co.uk/guitars/acoustic/12-string/ página 1
+fichas: 11526 en la lista · 1105 sin datos · 9833 solo con la página de categoría · 11386 fichas por abrir
+fichas leídas: 332 buenas · respuestas {'cat 200': 195, 'ficha 200': 332} · motivo: tiempo
+guardadas: 11109 fichas con datos, 0 retiradas
