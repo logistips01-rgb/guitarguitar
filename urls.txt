@@ -398,7 +398,6 @@ https://www.guitarguitar.co.uk/product/10092317194128--schecter-omen-extreme-6-s
 https://www.guitarguitar.co.uk/product/10092913145058--yamaha-cg122mc-classical-cedar
 https://www.guitarguitar.co.uk/product/10092913163858--yamaha-cg122ms-classical-spruce
 https://www.guitarguitar.co.uk/product/10092913184358--yamaha-cg142s-classical-spruce
-https://www.guitarguitar.co.uk/product/10092913210158--yamaha-cg162c-cedar
 https://www.guitarguitar.co.uk/product/10100713264832--rode-nt55-matched-pair-condenser-microphones
 https://www.guitarguitar.co.uk/product/10110211015512--yamaha-fc-7-expression-pedal
 https://www.guitarguitar.co.uk/product/10110414082932--elixir-nanoweb-long-scale-bass-4-string-set-gauge-045-105
@@ -2300,7 +2299,9 @@ https://www.guitarguitar.co.uk/product/180410325787008--leathergraft-road-worn-l
 https://www.guitarguitar.co.uk/product/180412325924008--gibson-l-00-standard-vintage-sunburst
 https://www.guitarguitar.co.uk/product/180412325988008--gibson-j-45-standard-vintage-sunburst-left-handed
 https://www.guitarguitar.co.uk/product/180419326282008--daddario-planet-waves-pro-capo-black
+https://www.guitarguitar.co.uk/product/180419326283008--daddario-planet-waves-tri-action-capo-black
 https://www.guitarguitar.co.uk/product/180419326284008--daddario-planet-waves-cradle-capo
+https://www.guitarguitar.co.uk/product/180419326285008--daddario-planet-waves-bass-maintenance-kit
 https://www.guitarguitar.co.uk/product/180419326290008--daddario-planet-waves-napped-cotton-polishing-cloth
 https://www.guitarguitar.co.uk/product/180419326291008--daddario-planet-waves-restore-1-oz-deep-cleaning-polish
 https://www.guitarguitar.co.uk/product/180419326293008--daddario-planet-waves-shine-1oz-instant-spray-cleaner-polish
@@ -2416,6 +2417,7 @@ https://www.guitarguitar.co.uk/product/180831331984008--fender-custom-telecaster
 https://www.guitarguitar.co.uk/product/180831331985008--fender-custom-telecaster-fmt-hh-black-cherry-burst-indian-laure
 https://www.guitarguitar.co.uk/product/180906332274008--qsc-cp8-speaker-bag-single
 https://www.guitarguitar.co.uk/product/180906332275008--qsc-cp12-speaker-bag-single
+https://www.guitarguitar.co.uk/product/180907332297008--yamaha-dzr10-single-10-inch-active-speaker
 https://www.guitarguitar.co.uk/product/180907332298008--yamaha-dzr12-active-pa-speaker-single
 https://www.guitarguitar.co.uk/product/180907332299008--yamaha-dzr15-active-pa-speaker-single
 https://www.guitarguitar.co.uk/product/180907332300008--yamaha-dzr315-15-inch-active-speaker
@@ -2870,7 +2872,6 @@ https://www.guitarguitar.co.uk/product/190426342676008--taylor-renaissance-strap
 https://www.guitarguitar.co.uk/product/190426342678008--taylor-century-strap-medium-brownbutterscotchblack-leather-25-i
 https://www.guitarguitar.co.uk/product/190426342680008--taylor-element-strap-browncream-leather-25-inch
 https://www.guitarguitar.co.uk/product/190426342684008--taylor-grand-pacific-strap-brown-leather-nickel-conchos-3-inch
-https://www.guitarguitar.co.uk/product/190426342687008--taylor-gs-mini-tan-gig-bag
 https://www.guitarguitar.co.uk/product/190426342689008--taylor-nouveau-strap-medium-brownbutterscotchdistressed-brown-l
 https://www.guitarguitar.co.uk/product/190426342690008--taylor-element-strap-dark-brown-distressed-leather-25-inch
 https://www.guitarguitar.co.uk/product/190426342694008--taylor-150e-gig-bag
@@ -3056,7 +3057,6 @@ https://www.guitarguitar.co.uk/product/191125351536008--zoom-a1-four-acoustic-mu
 https://www.guitarguitar.co.uk/product/191127351598008--fender-custom-shop-51-nocaster-telecaster-pickups
 https://www.guitarguitar.co.uk/product/191127351605008--fender-6-saddle-american-series-telecaster-bridge-assembly-chro
 https://www.guitarguitar.co.uk/product/191127351610008--fender-pure-vintage-250k-solid-shaft-potentiometer-with-mountin
-https://www.guitarguitar.co.uk/product/191127351614008--fender-spa-telecaster-barrel-switch-tips-black
 https://www.guitarguitar.co.uk/product/191127351620008--fender-pickguardcontrol-plate-mounting-screws-chrome
 https://www.guitarguitar.co.uk/product/191202351815008--sigma-dmce-bkb-blackburst
 https://www.guitarguitar.co.uk/product/191202351824008--nord-piano-monitors-v2-with-brackets
@@ -3207,7 +3207,6 @@ https://www.guitarguitar.co.uk/product/200109353787008--seymour-duncan-studio-ba
 https://www.guitarguitar.co.uk/product/200110353860008--taylor-bt1-baby
 https://www.guitarguitar.co.uk/product/200110353868008--taylor-gs-mini-e-koa-plus
 https://www.guitarguitar.co.uk/product/200110353868008-27378859--taylor-gs-mini-e-koa-plus-2207316573
-https://www.guitarguitar.co.uk/product/200110353868008-27379748--taylor-gs-mini-e-koa-plus-2208036002
 https://www.guitarguitar.co.uk/product/200110353868008-27422807--taylor-gs-mini-e-koa-plus-2208046509
 https://www.guitarguitar.co.uk/product/200113354014008--prs-john-mayer-silver-sky-polar-blue-rosewood-fingerboard
 https://www.guitarguitar.co.uk/product/200113354023008--prs-john-mayer-silver-sky-moc-sand-maple-fingerboard
@@ -4006,7 +4005,6 @@ https://www.guitarguitar.co.uk/product/210608370276008--ibanez-tcy10le-talman-el
 https://www.guitarguitar.co.uk/product/210608370281025--ernie-ball-10ft3m-braided-straightangle-instrument-cable
 https://www.guitarguitar.co.uk/product/210611370356025--way-huge-sto-super-terrific-overdrive
 https://www.guitarguitar.co.uk/product/210611370358025--peavey-vypyr-x2-combo-modelling-amp
-https://www.guitarguitar.co.uk/product/210611370376025--positive-grid-spark-pearl-combo-modelling-amp
 https://www.guitarguitar.co.uk/product/210614370440003--suhr-discovery-delay
 https://www.guitarguitar.co.uk/product/210616370493025--boss-hm-2w-heavy-metal-distortion
 https://www.guitarguitar.co.uk/product/210617370548008--orange-crush-bass-50-glenn-hughes-limited-edition-combo-solid-s
@@ -4967,7 +4965,6 @@ https://www.guitarguitar.co.uk/product/220906392183008--fender-acoustasonic-play
 https://www.guitarguitar.co.uk/product/220906392185008--fender-acoustasonic-player-jazzmaster-antique-olive-rosewood-fi
 https://www.guitarguitar.co.uk/product/220906392186008--fender-acoustasonic-player-jazzmaster-ice-blue-rosewood-fingerb
 https://www.guitarguitar.co.uk/product/220906392201008--fender-mustang-micro-case
-https://www.guitarguitar.co.uk/product/220906392203008--fender-pasadena-woven-strap-blue-snowflake
 https://www.guitarguitar.co.uk/product/220906392204008--fender-pasadena-woven-strap-cathedral
 https://www.guitarguitar.co.uk/product/220906392218008--fender-precision-to-jazz-bass-conversion-neck-maple-fingerboard
 https://www.guitarguitar.co.uk/product/220906392220008--fender-flash-20-rechargeable-tuner
@@ -5253,7 +5250,6 @@ https://www.guitarguitar.co.uk/product/230127399497025--mxr-6-inch-ribbon-patch-
 https://www.guitarguitar.co.uk/product/230127399498025--mxr-3-inch-trs-ribbon-patch-cable-3-pack
 https://www.guitarguitar.co.uk/product/230127399499025--mxr-6-inch-trs-ribbon-patch-cable-3-pack
 https://www.guitarguitar.co.uk/product/230127399501025--mxr-1ft-ribbon-patch-cable
-https://www.guitarguitar.co.uk/product/230127399502025--mxr-3ft-ribbon-patch-cable
 https://www.guitarguitar.co.uk/product/230127399503025--mxr-1ft-trs-ribbon-patch-cable
 https://www.guitarguitar.co.uk/product/230127399504025--mxr-3ft-trs-ribbon-patch-cable
 https://www.guitarguitar.co.uk/product/230127399520027--shure-glxd16uk-z4-wireless-guitar-pedal-system
@@ -5540,7 +5536,6 @@ https://www.guitarguitar.co.uk/product/230406403386025--taylor-es-wire-clip-5-pa
 https://www.guitarguitar.co.uk/product/230406403388025--taylor-es12-es13-9v-battery-box
 https://www.guitarguitar.co.uk/product/230406403391025--taylor-est-battery-box-housing-assembly-and-cartridge
 https://www.guitarguitar.co.uk/product/230406403511025--taylor-pickguard-right-handed-dnjm-5-inch-tortoiseshell
-https://www.guitarguitar.co.uk/product/230406403514025--taylor-pickguard-right-handed-dnjm-55-inch-tortoiseshell
 https://www.guitarguitar.co.uk/product/230406403520025--taylor-pickguard-right-handed-grand-auditoriumgrand-symphony-5
 https://www.guitarguitar.co.uk/product/230406403522025--taylor-pickguard-right-handed-grand-auditoriumgrand-symphony-5
 https://www.guitarguitar.co.uk/product/230406403525025--taylor-pickguard-right-handed-grand-auditoriumgrand-symphony-55
@@ -5615,7 +5610,6 @@ https://www.guitarguitar.co.uk/product/230505404762008--fender-made-in-japan-art
 https://www.guitarguitar.co.uk/product/230509404906008--ibanez-gio-grg170dx-silver
 https://www.guitarguitar.co.uk/product/230510404918025--taylor-gs-mini-e-koa-es-b-12
 https://www.guitarguitar.co.uk/product/230510404918025-27032979--taylor-gs-mini-e-koa-es-b-12-2206036232
-https://www.guitarguitar.co.uk/product/230510404918025-27378917--taylor-gs-mini-e-koa-es-b-12-2207226157
 https://www.guitarguitar.co.uk/product/230510404918025-27379750--taylor-gs-mini-e-koa-es-b-12-2207226158
 https://www.guitarguitar.co.uk/product/230511404965027--teenage-engineering-cm-15-portable-studio-condenser-microphone
 https://www.guitarguitar.co.uk/product/230512404980008--fender-custom-shop-fat-60s-stratocaster-single-coil-pickups
@@ -5764,6 +5758,7 @@ https://www.guitarguitar.co.uk/product/230619406776008--gibson-sg-supreme-transl
 https://www.guitarguitar.co.uk/product/230619406777008--gibson-sg-supreme-wine-red
 https://www.guitarguitar.co.uk/product/230619406778008--epiphone-adam-jones-1979-les-paul-custom-antique-silverburst
 https://www.guitarguitar.co.uk/product/230619406784008--epiphone-thunderbird-64-silver-mist
+https://www.guitarguitar.co.uk/product/230619406786008--epiphone-thunderbird-64-inverness-green
 https://www.guitarguitar.co.uk/product/230620406837025--mxr-m87-bass-compressor-blackout-series
 https://www.guitarguitar.co.uk/product/230620406838025--mxr-m82-bass-envelope-filter-blackout-series
 https://www.guitarguitar.co.uk/product/230621406871008--source-audio-ventris-dual-reverb-pedal
@@ -6144,7 +6139,6 @@ https://www.guitarguitar.co.uk/product/231115415579020--taylor-beacon-clip-on-tu
 https://www.guitarguitar.co.uk/product/231120415709008--boss-ir-2-amp-and-cabinet-modeller-pedal
 https://www.guitarguitar.co.uk/product/231120415714008--kma-machines-aby-switcher-pedal
 https://www.guitarguitar.co.uk/product/231120415715008--kma-machines-stereo-aby-switcher-pedal
-https://www.guitarguitar.co.uk/product/231120415724020--taylor-414ce-r-grand-auditorium-natural
 https://www.guitarguitar.co.uk/product/231120415748008--fender-limited-edition-player-plus-meteora-black-ebony-fingerbo
 https://www.guitarguitar.co.uk/product/231122415782020--strandberg-boden-bass-standard-5-natural
 https://www.guitarguitar.co.uk/product/231122415783020--strandberg-boden-bass-standard-5-charcoal
@@ -6561,6 +6555,7 @@ https://www.guitarguitar.co.uk/product/240315420891008--line-6-catalyst-cx-200-c
 https://www.guitarguitar.co.uk/product/240315420892008--line-6-catalyst-cx-60-combo-modelling-amp
 https://www.guitarguitar.co.uk/product/240315420918008--mark-bass-cmb-151-black-line-150w-1x15-solid-state-bass-combo-a
 https://www.guitarguitar.co.uk/product/240319421056008--fishman-loudbox-micro-combo-acoustic-amp
+https://www.guitarguitar.co.uk/product/240319421069020--leathergraft-guitarguitar-black-webbing-strap
 https://www.guitarguitar.co.uk/product/240319421078027--se-electronics-bl8-boundary-microphone
 https://www.guitarguitar.co.uk/product/240319421079027--se-electronics-v7-mk-myles-kennedy-signature-dynamic-microphone
 https://www.guitarguitar.co.uk/product/240322421147008--duesenberg-alliance-bros-landreth-daves-bass-catalina-sunset-ro
@@ -7164,7 +7159,6 @@ https://www.guitarguitar.co.uk/product/240827428789008--schecter-c-5-standard-to
 https://www.guitarguitar.co.uk/product/240827428790008--schecter-c-5-standard-charcoal-satin
 https://www.guitarguitar.co.uk/product/240828428802008--engl-e658-steve-morse-signature-20-valve-amp-head
 https://www.guitarguitar.co.uk/product/240828428804020--friedman-jake-e-lee-signature-dual-tube-preamp-pedal
-https://www.guitarguitar.co.uk/product/240828428840020--martin-15-series-000-15e
 https://www.guitarguitar.co.uk/product/240829428866008--gator-tsa-case-for-neural-dsp-quad-cortex
 https://www.guitarguitar.co.uk/product/240829428872020--prs-silver-sky-venetian-blue-rosewood-fingerboard
 https://www.guitarguitar.co.uk/product/240829428872020-27032679--prs-silver-sky-venetian-blue-rosewood-fingerboard-0436
@@ -7211,7 +7205,9 @@ https://www.guitarguitar.co.uk/product/240919429920020--martin-lx1-life-is-good
 https://www.guitarguitar.co.uk/product/240919429921020--sigma-000a-white-pearl
 https://www.guitarguitar.co.uk/product/240919429922020--sigma-s000a-white-pearl
 https://www.guitarguitar.co.uk/product/240919429923020--gibson-les-paul-studio-session-cobalt-burst
+https://www.guitarguitar.co.uk/product/240919429923020-27207633--gibson-les-paul-studio-session-cobalt-burst-225960233
 https://www.guitarguitar.co.uk/product/240919429924020--gibson-les-paul-studio-session-bourbon-burst
+https://www.guitarguitar.co.uk/product/240919429924020-27020093--gibson-les-paul-studio-session-bourbon-burst-226660301
 https://www.guitarguitar.co.uk/product/240919429924020-27207606--gibson-les-paul-studio-session-bourbon-burst-225160091
 https://www.guitarguitar.co.uk/product/240919429924020-27207607--gibson-les-paul-studio-session-bourbon-burst-226660184
 https://www.guitarguitar.co.uk/product/240919429925020--gibson-les-paul-studio-session-translucent-ebony-burst
@@ -7466,6 +7462,7 @@ https://www.guitarguitar.co.uk/product/241220433639008--gibson-j-45-special-sati
 https://www.guitarguitar.co.uk/product/241220433640008--gibson-l-00-special-satin-vintage-sunburst
 https://www.guitarguitar.co.uk/product/241220433641008--gibson-l-00-special-satin-wine-red
 https://www.guitarguitar.co.uk/product/241220433642008--gibson-hummingbird-special-satin-vintage-cherry-sunburst
+https://www.guitarguitar.co.uk/product/241220433642008-27207207--gibson-hummingbird-special-satin-vintage-cherry-sunbur
 https://www.guitarguitar.co.uk/product/241220433642008-27207208--gibson-hummingbird-special-satin-vintage-cherry-sunbur
 https://www.guitarguitar.co.uk/product/241220433643008--gibson-hummingbird-special-satin-wine-red
 https://www.guitarguitar.co.uk/product/241220433644008--gibson-j-45-standard-heritage-cherry-sunburst
@@ -8061,7 +8058,6 @@ https://www.guitarguitar.co.uk/product/250418440127025--washburn-n24-nuno-vintag
 https://www.guitarguitar.co.uk/product/250423440312025--dingwall-ng3-5-string-ferrari-green
 https://www.guitarguitar.co.uk/product/250423440315027--qtx-handheld-microphone-vhf-wireless-system
 https://www.guitarguitar.co.uk/product/250423440316008--fender-dragon-capo
-https://www.guitarguitar.co.uk/product/250423440319008--fender-351-wall-hanger-black
 https://www.guitarguitar.co.uk/product/250423440322008--fender-351-wall-hanger-maple
 https://www.guitarguitar.co.uk/product/250423440323008--fender-guitarbass-multi-tool
 https://www.guitarguitar.co.uk/product/250423440329025--taylor-210ce-c-class-bracing
@@ -8240,7 +8236,6 @@ https://www.guitarguitar.co.uk/product/250603443010025--fender-american-professi
 https://www.guitarguitar.co.uk/product/250603443010025-27474848--fender-american-professional-classic-stratocaster-fade
 https://www.guitarguitar.co.uk/product/250603443010025-27475160--fender-american-professional-classic-stratocaster-fade
 https://www.guitarguitar.co.uk/product/250603443011025--fender-american-professional-classic-stratocaster-3-colour-sunb
-https://www.guitarguitar.co.uk/product/250603443011025-26773900--fender-american-professional-classic-stratocaster-3-co
 https://www.guitarguitar.co.uk/product/250603443012025--fender-american-professional-classic-stratocaster-faded-lake-pl
 https://www.guitarguitar.co.uk/product/250603443013025--fender-american-professional-classic-stratocaster-faded-firemis
 https://www.guitarguitar.co.uk/product/250603443014025-24816385--fender-american-professional-classic-stratocaster-hss
@@ -8917,6 +8912,7 @@ https://www.guitarguitar.co.uk/product/251029449902025--prs-se-p20e-parlor-fire-
 https://www.guitarguitar.co.uk/product/251030449924027--ik-multimedia-tonex-plug-headphone-amp
 https://www.guitarguitar.co.uk/product/251031449962025--yamaha-tas3-c-transacoustic-natural
 https://www.guitarguitar.co.uk/product/251031449963025--yamaha-tas3-c-transacoustic-sandburst
+https://www.guitarguitar.co.uk/product/251031449997027--yamaha-sc-kb650-keyboard-bag
 https://www.guitarguitar.co.uk/product/251103450052025--taylor-gold-label-817e-sunburst-grand-pacific
 https://www.guitarguitar.co.uk/product/251103450066008--squier-fsr-classic-vibe-70s-stratocaster-mocha-indian-laurel-fi
 https://www.guitarguitar.co.uk/product/251103450068008--fender-blues-junior-iv-combo-valve-amp-colour-trio-fsr-red-whit
@@ -9201,6 +9197,7 @@ https://www.guitarguitar.co.uk/product/251215451639027--yamaha-mgx16b-black-digi
 https://www.guitarguitar.co.uk/product/251215451640027--yamaha-mgx16w-white-digital-mixing-console
 https://www.guitarguitar.co.uk/product/251215451642027--yamaha-mgx16v-white-desk-digital-mixing-console-with-video-inte
 https://www.guitarguitar.co.uk/product/251216451643025--taylor-314ce-next-generation-grand-auditorium
+https://www.guitarguitar.co.uk/product/251216451643025-27436541--taylor-314ce-next-generation-grand-auditorium-12052260
 https://www.guitarguitar.co.uk/product/251216451644025--taylor-324ce-next-generation
 https://www.guitarguitar.co.uk/product/251216451645025--taylor-414ce-natural-next-generation
 https://www.guitarguitar.co.uk/product/251216451645025-27142190--taylor-414ce-natural-next-generation-1206056049
@@ -9778,9 +9775,6 @@ https://www.guitarguitar.co.uk/product/260310454928008--gibson-premium-soft-case
 https://www.guitarguitar.co.uk/product/260310454936025--taylor-514ce-next-generation-grand-auditorium
 https://www.guitarguitar.co.uk/product/260310454936025-26966680--taylor-514ce-next-generation-grand-auditorium-12052960
 https://www.guitarguitar.co.uk/product/260310454937025--taylor-builders-edition-514ce-grand-auditorium-natural-next-gen
-https://www.guitarguitar.co.uk/product/260310454939025--taylor-builders-edition-524ce-next-generation-grand-auditorium
-https://www.guitarguitar.co.uk/product/260310454939025-27032978--taylor-builders-edition-524ce-next-generation-grand-au
-https://www.guitarguitar.co.uk/product/260310454940025--taylor-614ce-next-generation-grand-auditorium
 https://www.guitarguitar.co.uk/product/260310454941025--taylor-714ce-next-generation-grand-auditorium
 https://www.guitarguitar.co.uk/product/260310454941025-27379747--taylor-714ce-next-generation-grand-auditorium-12081260
 https://www.guitarguitar.co.uk/product/260310454942025--taylor-builders-edition-914ce-next-generation-grand-auditorium
@@ -10220,7 +10214,6 @@ https://www.guitarguitar.co.uk/product/260604458503008--fender-american-professi
 https://www.guitarguitar.co.uk/product/260604458504008--fender-american-professional-telecaster-rosewood-fingerboard-3
 https://www.guitarguitar.co.uk/product/260604458504008-26369460--fender-american-professional-telecaster-rosewood-finge
 https://www.guitarguitar.co.uk/product/260604458504008-26369555--fender-american-professional-telecaster-rosewood-finge
-https://www.guitarguitar.co.uk/product/260604458504008-26369557--fender-american-professional-telecaster-rosewood-finge
 https://www.guitarguitar.co.uk/product/260604458504008-26369559--fender-american-professional-telecaster-rosewood-finge
 https://www.guitarguitar.co.uk/product/260604458505008--fender-american-professional-telecaster-rosewood-fingerboard-bl
 https://www.guitarguitar.co.uk/product/260604458505008-26368998--fender-american-professional-telecaster-rosewood-finge
@@ -10260,7 +10253,6 @@ https://www.guitarguitar.co.uk/product/260604458514008-26369515--fender-american
 https://www.guitarguitar.co.uk/product/260604458515008--fender-american-professional-hot-shot-telecaster-rosewood-finge
 https://www.guitarguitar.co.uk/product/260604458516008--fender-american-professional-hot-shot-telecaster-rosewood-finge
 https://www.guitarguitar.co.uk/product/260604458517008--fender-american-professional-hot-shot-telecaster-rosewood-finge
-https://www.guitarguitar.co.uk/product/260604458517008-26438001--fender-american-professional-hot-shot-telecaster-rosew
 https://www.guitarguitar.co.uk/product/260604458518008--fender-american-professional-hot-shot-telecaster-maple-fingerbo
 https://www.guitarguitar.co.uk/product/260604458518008-26437989--fender-american-professional-hot-shot-telecaster-maple
 https://www.guitarguitar.co.uk/product/260604458519008--fender-american-professional-hot-shot-telecaster-maple-fingerbo
@@ -10895,7 +10887,6 @@ https://www.guitarguitar.co.uk/product/260910462897008--yamaha-pacifica-standard
 https://www.guitarguitar.co.uk/product/260915463084027--engl-fireball-25-e633-blackout-valve-amp-head
 https://www.guitarguitar.co.uk/product/260915463088027--engl-fireball-25-kt77-blackout-valve-amp-head
 https://www.guitarguitar.co.uk/product/260915463104027--chord-stage-piano-bag-88-key
-https://www.guitarguitar.co.uk/product/260916463117027-26536097--dingwall-combustion-3-pickup-6-string-ultraviolet-burs
 https://www.guitarguitar.co.uk/product/260916463119027-26536102--dingwall-ng3-4-string-matte-pegasus-red-maple-fingerbo
 https://www.guitarguitar.co.uk/product/260916463120027-26536100--dingwall-ng3-5-string-ferrari-red-maple-fingerboard-21
 https://www.guitarguitar.co.uk/product/260916463120027-26536101--dingwall-ng3-5-string-ferrari-red-maple-fingerboard-21
@@ -10953,7 +10944,7 @@ https://www.guitarguitar.co.uk/product/261002463863008-26659068--gibson-les-paul
 https://www.guitarguitar.co.uk/product/261002463864008-26659041--gibson-les-paul-standard-50s-aaa-figured-top-cherry-su
 https://www.guitarguitar.co.uk/product/261002463864008-26659042--gibson-les-paul-standard-50s-aaa-figured-top-cherry-su
 https://www.guitarguitar.co.uk/product/261002463865008-26659052--gibson-guitarguitar-exclusive-les-paul-standard-50s-aa
-https://www.guitarguitar.co.uk/product/261002463869008-26659059--gibson-les-paul-standard-60s-aaa-figured-top-heritage
+https://www.guitarguitar.co.uk/product/261002463867008-27207491--gibson-les-paul-standard-60s-aaa-figured-top-honey-lem
 https://www.guitarguitar.co.uk/product/261002463880008--eastman-fullertone-sc52-vintage-butterscotch
 https://www.guitarguitar.co.uk/product/261002463881008--eastman-fullertone-dc62-vintage-sunburst
 https://www.guitarguitar.co.uk/product/261002463882008--eastman-t59s-vintage-satin-faded-cherry
@@ -11268,7 +11259,6 @@ https://www.guitarguitar.co.uk/product/c261118465810027--nord-piano-6-88-with-no
 https://www.guitarguitar.co.uk/product/c261118465813027--nord-electro-7-61-note-with-nord-61-softcase-and-pedal-two
 https://www.guitarguitar.co.uk/product/c261207466535027--nord-stage-4-88-and-soft-case-for-stage-88
 https://www.guitarguitar.co.uk/product/px260501457301001--fender-artist-stratocaster-eric-clapton-olympic-white-pre-own
-https://www.guitarguitar.co.uk/product/px260602458429027--fender-american-ultra-precision-bass-ultraburst-rosewood-fing
 https://www.guitarguitar.co.uk/product/px260707460346001--fender-american-ultra-luxe-vintage-60s-stratocaster-hss-sea-f
 https://www.guitarguitar.co.uk/product/px260714460596004--fender-2007-american-vintage-hot-rod-52-telecaster-butterscot
 https://www.guitarguitar.co.uk/product/px260725460985004--fender-2013-limited-edition-58-stratocaster-3-tone-sunburst-m
@@ -11281,6 +11271,7 @@ https://www.guitarguitar.co.uk/product/px260822462118004--music-man-2008-stingra
 https://www.guitarguitar.co.uk/product/px260829462390024--line-6-helix-stadium-xl-modelling-amp-and-multi-effects-proce
 https://www.guitarguitar.co.uk/product/px260904462620027--fender-1992-deluxe-precision-bass-plus-midnight-blue-rosewood
 https://www.guitarguitar.co.uk/product/px260904462621024--fender-2017-american-original-60s-stratocaster-olympic-white
+https://www.guitarguitar.co.uk/product/px260905462675024--fender-american-original-60s-stratocaster-rosewood-fingerboar
 https://www.guitarguitar.co.uk/product/px260905462687004--mooer-ge300-amp-modelling-and-multi-effects-processor-pre-own
 https://www.guitarguitar.co.uk/product/px260907462746027--fender-american-vintage-ii-1963-telecaster-rosewood-fingerboa
 https://www.guitarguitar.co.uk/product/px260909462878003--fender-2020-stories-collection-eric-johnson-1954-virginia-str
@@ -11298,11 +11289,11 @@ https://www.guitarguitar.co.uk/product/px261001463814001--evh-2012-wolfgang-usa-
 https://www.guitarguitar.co.uk/product/px261003463896003--boss-gt-1000-guitar-amp-modeller-and-multi-effects-processor
 https://www.guitarguitar.co.uk/product/px261003463898001--ibanez-2024-signature-js240ps-premium-joe-satriani-candy-appl
 https://www.guitarguitar.co.uk/product/px261003463899001--esp-ltd-2023-kh-v-kirk-hammett-signature-red-sparkle-pre-owne
+https://www.guitarguitar.co.uk/product/px261007464076027--fender-2019-american-original-60s-stratocaster-candy-apple-re
 https://www.guitarguitar.co.uk/product/px261007464085004--gibson-custom-shop-59-les-paul-standard-made-2-measure-aged-c
-https://www.guitarguitar.co.uk/product/px261009464182002--gibson-2018-les-paul-hp-standard-heritage-cherry-sunburst-pre
 https://www.guitarguitar.co.uk/product/px261011464261004--fender-american-elite-stratocaster-maple-fingerboard-olympic
 https://www.guitarguitar.co.uk/product/px261015464421027--prs-s2-2015-standard-24-dots-mccarty-tobacco-sunburst-pre-own
-https://www.guitarguitar.co.uk/product/px261016464457006--laney-l20h-lionheart-20-watt-valve-amp-head-lt212-lionheart-2
+https://www.guitarguitar.co.uk/product/px261016464457006--laney-l20h-lionheart-20-watt-valve-amp-head-and-lt212-lionhea
 https://www.guitarguitar.co.uk/product/px261017464472006--vox-60th-anniversary-ac30-handwired-made-in-uk-combo-valve-am
 https://www.guitarguitar.co.uk/product/px261021464612027--ibanez-js1000-bp-joe-satriani-signature-model-black-pearl-pre
 https://www.guitarguitar.co.uk/product/px261022464639001--fender-2023-american-professional-ii-telecaster-deluxe-3-tone
@@ -11310,7 +11301,6 @@ https://www.guitarguitar.co.uk/product/px261022464642004--ovation-pro-series-205
 https://www.guitarguitar.co.uk/product/px261024464760001--fender-75th-anniversary-american-professional-ii-custom-telec
 https://www.guitarguitar.co.uk/product/px261025464808006--gibson-custom-shop-2022-1964-sg-standard-reissue-maestro-vibr
 https://www.guitarguitar.co.uk/product/px261029464971024--martin-2025-custom-shop-north-street-edition-om-18-sinker-mah
-https://www.guitarguitar.co.uk/product/px261030464991027--fender-2024-american-vintage-ii-61-stratocaster-rosewood-fing
 https://www.guitarguitar.co.uk/product/px261030465004004--evh-5150iii-hypersonic-6l6-1x12-combo-modelling-amp-ivory-pre
 https://www.guitarguitar.co.uk/product/px261031465061024--fender-1999-tl-72-72-reissue-telecaster-3-tone-sunburst-left
 https://www.guitarguitar.co.uk/product/px261101465072004--marshall-jvm210c-100-watt-2x12-2-channel-combo-valve-amp-pre
@@ -11330,8 +11320,6 @@ https://www.guitarguitar.co.uk/product/px261110465423027--fender-2024-american-p
 https://www.guitarguitar.co.uk/product/px261111465449004--universal-audio-uafx-lion-68-super-lead-amplifier-emulation-p
 https://www.guitarguitar.co.uk/product/px261113465511027--fender-2024-american-professional-ii-stratocaster-dark-night
 https://www.guitarguitar.co.uk/product/px261113465547002--fender-2018-limited-edition-jaguar-stratocaster-candy-apple-r
-https://www.guitarguitar.co.uk/product/px261114465585002--ibanez-2021-signature-jivajr-nita-strauss-deep-sea-blonde-pre
-https://www.guitarguitar.co.uk/product/px261114465593004--fender-2013-fsr-american-stratocaster-rustic-ash-rosewood-fin
 https://www.guitarguitar.co.uk/product/px261114465603003--breedlove-2022-discovery-s-concert-edgeburst-bass-ce-sitka-sp
 https://www.guitarguitar.co.uk/product/px261115465642002--fender-2023-american-ultra-stratocaster-hss-cobra-blue-rosewo
 https://www.guitarguitar.co.uk/product/px261115465664001--fender-custom-shop-2013-deluxe-trans-ash-telecaster-tobacco-s
@@ -11340,6 +11328,8 @@ https://www.guitarguitar.co.uk/product/px261122466032002--gibson-2018-les-paul-c
 https://www.guitarguitar.co.uk/product/px261124466080027--fender-2025-made-in-japan-limited-hybrid-ii-stratocaster-blan
 https://www.guitarguitar.co.uk/product/px261124466107001--suhr-andy-wood-signature-series-modern-t-whiskey-barrel-gotoh
 https://www.guitarguitar.co.uk/product/px261125466129006--headrush-mx5-special-edition-silver-guitar-amp-modeller-and-m
+https://www.guitarguitar.co.uk/product/px261126466153002--fender-player-stratocaster-3-colour-sunburst-pau-ferro-finger
+https://www.guitarguitar.co.uk/product/px261126466154002--fender-player-stratocaster-maple-fingerboard-polar-white-pre
 https://www.guitarguitar.co.uk/product/px261126466165004--fender-2001-artist-stratocaster-stevie-ray-vaughan-3-colour-s
 https://www.guitarguitar.co.uk/product/px261126466168001--fender-american-ultra-ii-telecaster-solar-flare-ebony-fingerb
 https://www.guitarguitar.co.uk/product/px261126466169004--fender-custom-shop-2009-custom-classic-stratocaster-olympic-w
@@ -11348,7 +11338,6 @@ https://www.guitarguitar.co.uk/product/px261127466193004--fender-tone-master-del
 https://www.guitarguitar.co.uk/product/px261127466215006--boss-me-80-guitar-amp-modeller-and-multi-effects-processor-pe
 https://www.guitarguitar.co.uk/product/px261129466279003--music-man-sterling-sub-stingray-hh-ray4-candy-apple-red-pre-o
 https://www.guitarguitar.co.uk/product/px261129466284001--laney-black-country-customs-ironheart-loudpedal-martin-miller
-https://www.guitarguitar.co.uk/product/px261130466322001--fender-american-vintage-ii-1951-telecaster-butterscotch-blond
 https://www.guitarguitar.co.uk/product/px261201466344004--fender-2024-vintera-ii-70s-telecaster-deluxe-maple-fingerboar
 https://www.guitarguitar.co.uk/product/px261201466351006--engl-ritchie-blackmore-signature-e650-valve-amp-head-and-engl
 https://www.guitarguitar.co.uk/product/px261202466371006--taylor-2022-514ce-torrefied-sitka-spruceurban-ironbark-pre-ow
@@ -11359,15 +11348,14 @@ https://www.guitarguitar.co.uk/product/px261203466411001--yamaha-ll-ta-transacou
 https://www.guitarguitar.co.uk/product/px261203466416002--jackson-2023-american-series-soloist-sl2mg-ebony-fingerboard
 https://www.guitarguitar.co.uk/product/px261205466455003--gibson-2000-les-paul-studio-ebony-fingerboard-gold-hardware-p
 https://www.guitarguitar.co.uk/product/px261206466478001--jackson-pro-series-signature-diamond-rowe-monarkh-dr12mg-dark
-https://www.guitarguitar.co.uk/product/px261206466488006--fender-2022-player-stratocaster-tidepool-maple-fingerboard-pr
 https://www.guitarguitar.co.uk/product/px261208466543027--prs-2024-se-nf3-metallic-orange-rosewood-fingerboard-pre-owne
 https://www.guitarguitar.co.uk/product/px261210466644027--schecter-2017-solo-ii-standard-faded-vintage-sunburst-pre-own
 https://www.guitarguitar.co.uk/product/px261211466654001--taylor-214ce-deluxe-grand-auditorium-gold-hardware-left-hande
+https://www.guitarguitar.co.uk/product/px261212466702002--fender-2012-classic-player-baja-telecaster-maple-fingerboard
 https://www.guitarguitar.co.uk/product/px261212466717004--blackstar-ht1r-valve-amp-head-ht-112-guitar-cabinet-bronco-ta
 https://www.guitarguitar.co.uk/product/px261213466728004--martin-custom-shop-om-sitka-spruce-wild-grain-east-indian-ros
 https://www.guitarguitar.co.uk/product/px261214466746027--prs-2021-wood-library-custom-24-10-top-charcoal-fade-pre-owne
-https://www.guitarguitar.co.uk/product/px261215466779002--fishman-pro-lbt-600-loudbox-artist-with-bluetooth-combo-acous
-https://www.guitarguitar.co.uk/product/px261216466812027--schecter-2025-c-1-fr-s-sls-elite-evil-twin-satin-black-pre-ow
+https://www.guitarguitar.co.uk/product/px261217466920002--fender-american-ultra-jazzmaster-rosewood-fingerboard-mocha-b
 https://www.guitarguitar.co.uk/product/px261218466945006--gibson-southern-jumbo-original-left-handed-vintage-sunburst-p
 https://www.guitarguitar.co.uk/product/pxp260509457614027-24335289--gibson-2015-les-paul-special-double-cut-trans-yello
 https://www.guitarguitar.co.uk/product/pxp260607458933001-24759990--gibson-2015-les-paul-special-double-cut-heritage-ch
@@ -11390,6 +11378,7 @@ https://www.guitarguitar.co.uk/product/pxp260824462194027-25846339--fender-2002-
 https://www.guitarguitar.co.uk/product/pxp260825462201027-25859265--music-man-2019-bfr-albert-lee-hh-electric-shimmer-p
 https://www.guitarguitar.co.uk/product/pxp260826462280006-25873706--fender-1979-25th-anniversary-stratocaster-silver-pr
 https://www.guitarguitar.co.uk/product/pxp260827462304006-26398797--gibson-2011-les-paul-classic-tobacco-burst-pre-owne
+https://www.guitarguitar.co.uk/product/pxp260829462360027-25916168--eastman-t486-classic-double-cutaway-with-full-block
 https://www.guitarguitar.co.uk/product/pxp260901462516027-25958540--gibson-custom-shop-les-paul-class-5-quilt-trans-bla
 https://www.guitarguitar.co.uk/product/pxp260903462588003-25990471--fender-2018-american-original-50s-stratocaster-mapl
 https://www.guitarguitar.co.uk/product/pxp260904462610027-26044361--martin-2023-standard-series-d-45-left-handed-pre-ow
@@ -11419,7 +11408,6 @@ https://www.guitarguitar.co.uk/product/pxp261020464558024--music-man-2021-cutlas
 https://www.guitarguitar.co.uk/product/pxp261021464611027--fender-2025-tom-morello-soul-power-stratocaster-black-rosewo
 https://www.guitarguitar.co.uk/product/pxp261021464615027--taylor-2023-grand-pacific-adirondack-spruce-red-ironbark-pre
 https://www.guitarguitar.co.uk/product/pxp261021464625003--fender-custom-shop-2011-1963-stratocaster-relic-rosewood-fin
-https://www.guitarguitar.co.uk/product/pxp261022464645027--fender-american-original-60s-precision-bass-rosewood-fingerb
 https://www.guitarguitar.co.uk/product/pxp261024464782027--fender-custom-shop-2025-limited-roasted-50s-stratocaster-del
 https://www.guitarguitar.co.uk/product/pxp261024464786002--gibson-2012-les-paul-traditional-satin-tobacco-sunburst-pre
 https://www.guitarguitar.co.uk/product/pxp261024464791001--music-man-2022-sabre-hh-trem-honey-suckle-maple-fingerboard
@@ -11442,10 +11430,8 @@ https://www.guitarguitar.co.uk/product/pxp261112465494001--fender-limited-editio
 https://www.guitarguitar.co.uk/product/pxp261113465506001--gretsch-g6118t-players-edition-anniversary-2-tone-iridium-si
 https://www.guitarguitar.co.uk/product/pxp261113465523024--epiphone-2022-emily-wolfe-sheraton-stealth-black-aged-gloss
 https://www.guitarguitar.co.uk/product/pxp261113465528027--prs-2005-20th-anniversary-standard-24-satin-vintage-mahogany
-https://www.guitarguitar.co.uk/product/pxp261113465535027--fender-2019-player-stratocaster-black-maple-fingerboard-pre
 https://www.guitarguitar.co.uk/product/pxp261114465567024--fender-2022-limited-edition-vintera-road-worn-50s-stratocast
 https://www.guitarguitar.co.uk/product/pxp261114465598001--gibson-2024-hummingbird-original-heritage-cherry-sunburst-pr
-https://www.guitarguitar.co.uk/product/pxp261116465705006--neural-dsp-quad-cortex-floor-guitar-amp-modeller-and-multi-e
 https://www.guitarguitar.co.uk/product/pxp261117465712001--gibson-custom-shop-2019-1958-les-paul-junior-double-cut-reis
 https://www.guitarguitar.co.uk/product/pxp261120465975027--fender-richie-sambora-standard-stratocaster-lake-placid-blue
 https://www.guitarguitar.co.uk/product/pxp261120465983006--fender-2004-american-telecaster-nashville-b-bender-3-tone-su
@@ -11463,10 +11449,9 @@ https://www.guitarguitar.co.uk/product/pxp261201466363027--jackson-2023-pro-rhoa
 https://www.guitarguitar.co.uk/product/pxp261202466378004--schecter-diamond-series-stiletto-extreme-5-black-cherry-pre
 https://www.guitarguitar.co.uk/product/pxp261205466463006--suhr-2024-suhr-guitars-custom-modern-bengal-dealer-select-hs
 https://www.guitarguitar.co.uk/product/pxp261207466534001--fender-american-ultra-telecaster-texas-tea-rosewood-fingerbo
+https://www.guitarguitar.co.uk/product/pxp261208466540027--fender-2013-american-deluxe-telecaster-ash-butterscotch-blon
 https://www.guitarguitar.co.uk/product/pxp261208466541027--fender-custom-shop-2017-50s-strat-nos-2-tone-sunburst-aa-fla
 https://www.guitarguitar.co.uk/product/pxp261208466542001--ibanez-2021-signature-lgb30-nt-little-george-benson-natural
-https://www.guitarguitar.co.uk/product/pxp261208466570001--gretsch-2021-g2655-p90-streamliner-centre-block-junior-brown
-https://www.guitarguitar.co.uk/product/pxp261209466600027--fender-2022-player-precision-bass-3-color-sunburst-pau-ferro
 https://www.guitarguitar.co.uk/product/pxp261210466607006--fender-1997-jimi-hendrix-stratocaster-tribute-olympic-white
 https://www.guitarguitar.co.uk/product/pxp261211466657003--squier-paranormal-custom-nashville-stratocaster-laurel-finge
 https://www.guitarguitar.co.uk/product/pxp261212466696003--gibson-2012-non-reverse-thunderbird-bass-pelham-blue-pre-own
@@ -11477,3 +11462,4 @@ https://www.guitarguitar.co.uk/product/pxp261215466804001--fender-custom-shop-20
 https://www.guitarguitar.co.uk/product/pxp261216466814004--prs-2021-mccarty-594-hollowbody-ii-charcoal-cherry-burst-pre
 https://www.guitarguitar.co.uk/product/pxp261216466823004--suhr-classic-s-guitarguitar-dealer-select-swamp-ash-trans-so
 https://www.guitarguitar.co.uk/product/pxp261216466862006--fender-2019-american-pro-telecaster-maple-fingerboard-mystic
+https://www.guitarguitar.co.uk/product/pxp261217466887002--fender-player-telecaster-maple-fingerboard-butterscotch-blon
