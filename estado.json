@@ -1,0 +1,21 @@
+{
+ "github": {
+  "espera": 24.0,
+  "parada": 3,
+  "ultima": {
+   "fin": "2026-12-21T19:55:20Z",
+   "motivo": "robots 403"
+  }
+ },
+ "listados": {
+  "pag": 2,
+  "url": "https://www.guitarguitar.co.uk/digital-drums/drum-hardware/"
+ },
+ "listados_vuelta": "2026-12-30T05:37:56Z",
+ "parada": 0,
+ "ultima": {
+  "fin": "2027-01-02T06:08:27Z",
+  "motivo": "tiempo"
+ },
+ "via": "sesion"
+}

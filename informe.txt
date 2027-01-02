@@ -1,0 +1,10 @@
+== Guitarguitar · 2027-01-02T05:24:05Z · 45 min
+robots.txt: HTTP 200 · espera 3-6 s
+sitemap: HTTP 200 · 15471 productos
+categorías: 176 (sitemap general HTTP 200)
+https://www.guitarguitar.co.uk/recording/software/: HTTP 200, 0 productos: se pasa a la siguiente categoría
+páginas de categoría: 388 leídas · 8012 productos de la lista vistos (2 nuevos, 191 con precio o stock cambiado) · 5170 fuera de la lista · sigue en https://www.guitarguitar.co.uk/digital-drums/drum-hardware/ página 2
+  A MIRAR: «Pre-Order» en 8 productos (no se han tocado)
+fichas: 11465 en la lista · 266 sin datos · 9817 solo con la página de categoría · 11448 fichas por abrir
+fichas leídas: 135 buenas · respuestas {'cat 200': 389, 'ficha 200': 135} · motivo: tiempo
+guardadas: 11736 fichas con datos, 0 retiradas
